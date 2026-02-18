@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://byynm88fxfcft"]
+
+[ext_resource type="Texture2D" uid="uid://bcc3qu0q72k8i" path="res://assets/sprites/tiles/fantasytiles.png" id="1_ba0x2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nlgqw"]
+size = Vector2(74, 12)
+
+[node name="Platform" type="AnimatableBody2D" unique_id=767975670]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=487025375]
+texture = ExtResource("1_ba0x2")
+region_enabled = true
+region_rect = Rect2(164, 171, 75, 17)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=860356716]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_nlgqw")
+one_way_collision = true
